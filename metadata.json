@@ -1,0 +1,6 @@
+{
+  "name": "Transparent Public Infrastructure Management System",
+  "description": "A high-fidelity dashboard enabling absolute transparency in civic work, tracking budgets, projects, and citizen complaints across multiple administrative layers with a robust security monitor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
